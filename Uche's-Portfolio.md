@@ -1,5 +1,6 @@
 # Welcome Honey Bum!
 ## Here is my subtitle
+Here is a normal write up
 
 | Column 1 | Column 2 | Column 3|
 --- | --- | --- 
